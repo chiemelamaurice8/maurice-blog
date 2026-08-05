@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>MAURICE BLOG Dashboard</title>
+
+<link rel="stylesheet" href="admin.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>MAURICE BLOG ADMIN</h1>
+
+<a href="/admin/change-password.html">
+Change Password
+</a>
+
+<button id="logout">
+Logout
+</button>
+
+</header>
+
+
+<main>
+
+<section>
+
+<h2>Website Settings</h2>
+
+<form id="settingsForm">
+
+<input
+id="site_name"
+placeholder="Website Name"
+>
+
+<input
+id="logo"
+placeholder="Logo URL"
+>
+
+<label>
+Primary Color
+</label>
+
+<input
+type="color"
+id="primary_color"
+>
+
+<label>
+Background Color
+</label>
+
+<input
+type="color"
+id="background_color"
+>
+
+<button>
+Save Settings
+</button>
+
+</form>
+
+</section>
+
+
+<section>
+
+<h2>Create Blog Post</h2>
+
+<form id="postForm">
+
+<input
+id="title"
+placeholder="Post Title"
+required
+>
+
+<input
+id="image"
+placeholder="Image URL"
+>
+
+<textarea
+id="content"
+placeholder="Write your article..."
+required
+></textarea>
+
+<button>
+Publish Post
+</button>
+
+</form>
+
+</section>
+
+
+<section>
+
+<h2>Published Posts</h2>
+
+<div id="posts"></div>
+
+</section>
+
+</main>
+
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>
